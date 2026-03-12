@@ -1,6 +1,6 @@
 # Rock Paper Scissors - Python
 
-Simple project developed while learning Python.
+Project developed while learning Python.
 
 ## Features
 
